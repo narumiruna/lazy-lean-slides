@@ -1,8 +1,8 @@
 ---
 marp: true
 theme: gaia
-header: 'My Header'
-footer: 'My Footer'
+header: ''
+footer: ''
 paginate: true
 math: katex # or mathjax
 ---
